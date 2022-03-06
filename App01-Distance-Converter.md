@@ -78,7 +78,7 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
 
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/App01-UnitTest.png)
 
 *This screen shot needs replacing by the students own unit testing*
 
