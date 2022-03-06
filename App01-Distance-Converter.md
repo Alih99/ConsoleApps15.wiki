@@ -67,11 +67,12 @@ Meters to Feet
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
 and the system display a sensible error message and prompts the user again.
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/invalid%20distance%20test%20app%201.png)
+
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-### Screen Shot 4
-Screen shots showing that the outstanding features are working
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/invalid%20choice%20of%20distance%20unit%20test%20app%201.png)
 
 ## Feature Testing
 ### Unit Testing (50% of Testing)
