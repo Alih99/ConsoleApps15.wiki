@@ -49,8 +49,19 @@ Only one of the the following features is required to achieve an outstanding app
 ### Screen Shot 1 
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
+Miles to Feet
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/miles%20to%20feet.png)
+Feet to Miles
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/feet%20to%20miles.png)
+Miles to Meters
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/miles%20to%20metres.png)
+Meters to Miles
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/metres%20to%20miles.png)
+Feet to Meters
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/feet%20to%20metres.png)
+Meters to Feet
+![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/metres%20to%20feet.png)
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
