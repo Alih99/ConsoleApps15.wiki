@@ -42,6 +42,8 @@ Only one of the the following features is required to achieve an outstanding app
 ![Activity Diagram](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/UML%20Activity%20Diagram%20app%201.jpg)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
+![Activity Diagram](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/ClassDiagram1.png)
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
