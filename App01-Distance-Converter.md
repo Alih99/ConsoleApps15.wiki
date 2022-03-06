@@ -49,6 +49,7 @@ Only one of the the following features is required to achieve an outstanding app
 ### Screen Shot 1 
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
+
 Miles to Feet
 ![Screen Shot](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/miles%20to%20feet.png)
 Feet to Miles
