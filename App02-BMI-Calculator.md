@@ -42,8 +42,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Design
 ### UML Activity Diagram
 *The student should add an activity diagram here summarising the program activities*
+![Imperial BMI Units](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/UML%20Activity%20Diagram%20app%202.jpg)
 ### UML Class Diagram (10 Marks)
 *The student should add a full class diagram here*
+![Imperial BMI Units](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/UML%20Class%20Diagram%20app%202.png)
 ## Testing
 ### Console Screen Shots
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
