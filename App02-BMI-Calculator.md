@@ -55,8 +55,20 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 4. Displaying a message to BAME groups    
 
 *Please replace this example console screen shot*    
-
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+Imperial Normal
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Imperial%20Normal%20app2.png)   
+Metric Underweight 
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Metric%20Underweight%20app2.png)
+Imperial Overweight
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Imperial%20Overweight%20app%202.png)
+Metric Obese Class I
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Metric%20Obese%20Class%20I%20app2.png)
+Imperial Obese Class II
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Imperial%20Obese%20Class%20II%20app%202.png)
+Metric Obese Class III
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Metric%20Obese%20Class%20III%20app%202.png)
+Console Validation
+![BMI Calculator](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Console%20Validation%20app%202.png)
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
