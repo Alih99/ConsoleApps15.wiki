@@ -95,7 +95,7 @@ For the advanced features there should be 6 unit tests and the screen shot below
 | 08 | Metres to Miles | metres = 3218.69 | 2.0 | 2.0 |Pass |
 | 09 | Metres to Feet | metres = 1.0 | 3.28084 |3.28084  |Pass |
 | 10 | Metres to Feet | metres = 2.0 | 6.56168 |6.56168  |Pass |
-| 11 | Feet to Metres | feet = 3.28084 | 2.0 | 1.0  |Pass |
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0  |Pass |
 | 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0  |Pass |
 
 ### Invalid Black Box
