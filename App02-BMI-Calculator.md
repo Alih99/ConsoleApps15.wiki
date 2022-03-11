@@ -84,8 +84,30 @@ Console Validation
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Imperial BMI = 0 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 02 | Imperial BMI = 18 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 03 | Imperial BMI = 19 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 04 | Imperial BMI = 24 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 05 | Imperial BMI = 25 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 06 | Imperial BMI = 29 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 07 | Imperial BMI = 30 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 08 | Imperial BMI = 34| height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 09 | Imperial BMI = 35 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 10 | Imperial BMI = 39 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 11 | Imperial BMI = 40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 12 | Imperial BMI = >40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 13 | Metric BMI = 0 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 14 | Metric BMI = 18 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 15 | Metric BMI = 19 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 16 | Metric BMI = 24 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 17 | Metric BMI = 25 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 18 | Metric BMI = 29 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 19 | Metric BMI = 30 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 20 | Metric BMI = 34 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 21 | Metric BMI = 35 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 22 | Metric BMI = 39 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 23 | 	Metric BMI = 40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 24 | 	Metric BMI = >40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
@@ -93,7 +115,7 @@ Console Validation
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Added suggestion on how to lose weight or gain weight for the underweight and overweight
-2. An improvement that can be made to further this application is the addition of Yards and Kilometres, this would allow for a larger range of calculations and account for all measurement units.
-3. Fix the Negative calculations
+2. The addition of an error message when the user enters an amount to the units above a certain unachievable BMI such as 60, therefore the input would not be infinite to correct inputting mistakes or the incorrect use of the application.
+3. Improve the application by presenting the BMI to two decimal points, this would prevent the long numbered BMI measurement that is presented after calculation.
 4. Add more input for the user including age or gender for more accurate calculation
-5. No Graphic user interface
+5. Create a longer form for the user to fill out and add extra details, including their gender, race and activity level, this would help in deciding the correct information the user would need to move into a healthy weight, it would also present the necessary warnings the user is applicable to.
