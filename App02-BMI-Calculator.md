@@ -93,7 +93,7 @@ Console Validation
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Added suggestion on how to lose weight or gain weight for the underweight and overweight
-2. Multiple calculations. The calculation would continue until the user choose the exit option
-3. Add an exit option on the console menu
+2. An improvement that can be made to further this application is the addition of Yards and Kilometres, this would allow for a larger range of calculations and account for all measurement units.
+3. Fix the Negative calculations
 4. Add more input for the user including age or gender for more accurate calculation
-5. Improve the web interface by putting the result on the same page
+5. No Graphic user interface
