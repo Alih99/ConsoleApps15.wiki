@@ -84,30 +84,30 @@ Console Validation
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Imperial BMI = 0 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Imperial BMI = 18 | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
-| 03 | Imperial BMI = 19 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 04 | Imperial BMI = 24 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 05 | Imperial BMI = 25 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 06 | Imperial BMI = 29 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 07 | Imperial BMI = 30 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 08 | Imperial BMI = 34| height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 09 | Imperial BMI = 35 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 10 | Imperial BMI = 39 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 11 | Imperial BMI = 40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 12 | Imperial BMI = >40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 13 | Metric BMI = 0 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 14 | Metric BMI = 18 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 15 | Metric BMI = 19 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 16 | Metric BMI = 24 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 17 | Metric BMI = 25 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 18 | Metric BMI = 29 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 19 | Metric BMI = 30 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 20 | Metric BMI = 34 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 21 | Metric BMI = 35 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 22 | Metric BMI = 39 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 23 | 	Metric BMI = 40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 24 | 	Metric BMI = >40 | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
+| 01 | Imperial BMI = 0 | Stone = 0; Pounds = 0; Feet = 0; Inches = 0 | BMI = 17 |  |  |
+| 02 | Imperial BMI = 18 | Stone = 9; Pounds = 9; Feet = 6; Inches = 0 | BMI = 18 |  |  |
+| 03 | Imperial BMI = 19 | Stone = 10; Pounds = 0; Feet = 6; Inches = 0 | BMI = 17 |  |  |
+| 04 | Imperial BMI = 24 | Stone = 12; Pounds = 12; Feet = 6; Inches = 0 | BMI = 17 |  |  |
+| 05 | Imperial BMI = 25 | Stone = 13; Pounds = 3; Feet = 6; Inches = 0 | BMI = 17 |  |  |
+| 06 | Imperial BMI = 29 | Stone = 15; Pounds = 5; Feet = 6; Inches = 0 | BMI = 17 |  |  |
+| 07 | Imperial BMI = 30 | Stone = 11; Pounds = 1; Feet = 5; Inches = 0 | BMI = 17 |  |  |
+| 08 | Imperial BMI = 34 | Stone = 12; Pounds = 7; Feet = 5; Inches = 0 | BMI = 17 |  |  |
+| 09 | Imperial BMI = 35 | Stone = 12; Pounds = 12; Feet = 5; Inches = 0 | BMI = 17 |  |  |
+| 10 | Imperial BMI = 39 | Stone = 14; Pounds = 4; Feet = 5; Inches = 0 | BMI = 17 |  |  |
+| 11 | Imperial BMI = 40 | Stone = 14; Pounds = 9; Feet = 5; Inches = 0 | BMI = 17 |  |  |
+| 12 | Imperial BMI = >40 | Stone = 18; Pounds = 0; Feet = 5; Inches = 0 | BMI = 17 |  |  |
+| 13 | Metric BMI = 0 | Centimetres = 0; Kilograms = 0; | BMI = 17 |  |  |
+| 14 | Metric BMI = 18 | Centimetres = 180; Kilograms = 59; | BMI = 17 |  |  |
+| 15 | Metric BMI = 19 | Centimetres = 180; Kilograms = 62; | BMI = 17 |  |  |
+| 16 | Metric BMI = 24 | Centimetres = 180; Kilograms = 79; | BMI = 17 |  |  |
+| 17 | Metric BMI = 25 | Centimetres = 180; Kilograms = 82; | BMI = 17 |  |  |
+| 18 | Metric BMI = 29 | Centimetres = 180; Kilograms = 95; = 17 |  |  |
+| 19 | Metric BMI = 30 | Centimetres = 180; Kilograms = 98; | BMI = 17 |  |  |
+| 20 | Metric BMI = 34 | Centimetres = 152; Kilograms = 79; |  |  |
+| 21 | Metric BMI = 35 | Centimetres = 152; Kilograms = 82; = 17 |  |  |
+| 22 | Metric BMI = 39 | Centimetres = 152; Kilograms = 90; |  |  |
+| 23 | 	Metric BMI = 40 | Centimetres = 152; Kilograms = 93; |  |  |
+| 24 | 	Metric BMI = >40 | Centimetres = 152; Kilograms = 120; | BMI = 17 |  |  |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
