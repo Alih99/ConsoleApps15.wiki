@@ -25,9 +25,9 @@ The first version of this application will allow a tutor to enter a single mark 
 | 0-39 | F | Fail |
 ## Design
 ### UML: Use Case Diagram
-*to be inserted by the student*
+![Imperial BMI Units](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/App03-UMLDiagram.png)
 ### UML: Class Diagram 
-*to be inserted by the student*
+![Imperial BMI Units](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/App03-ClassDiagram.png)
 ## Testing
 
 ### Console Screen Shot
