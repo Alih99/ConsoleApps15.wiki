@@ -114,7 +114,7 @@ Console Validation
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Added suggestion on how to lose weight or gain weight for the underweight and overweight
+1. Added suggestions on how to lose weight or gain weight for the underweight and overweight
 2. The addition of an error message when the user enters an amount to the units above a certain unachievable BMI such as 60, therefore the input would not be infinite to correct inputting mistakes or the incorrect use of the application.
 3. Improve the application by presenting the BMI to two decimal points, this would prevent the long numbered BMI measurement that is presented after calculation.
 4. Add more input for the user including age or gender for more accurate calculation
