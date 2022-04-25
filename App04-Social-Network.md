@@ -70,9 +70,9 @@ Like and unlike a particular post
 *NONE*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. User can post video
+2. Cannot view the image
+3. There could be an option to be an option to delete all of a user's posts
+4. There should be an option to add a user's name to the comments/likes
+5. Add a profile for each user
 
