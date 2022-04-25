@@ -80,7 +80,7 @@ Console Validation
 ### BMI Chart Used
 
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
-![Unit Testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/App02-UnitTest.png)
+![Unit Testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/unit%20test%202.png)
 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
