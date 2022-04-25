@@ -60,8 +60,8 @@ Added new feature to edit the student name
 ![Unit Testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/unit%20test%203.png)
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An option could be added to select what piece of work or subject a mark is for.
+2. Add a new feature to enrol student to a course
+3. The output could be limited to only display the marks of a selected student.
+4. Add a new feature to remove a student
+5. The data could be saved and output statistics compared with the classes of previous years.
