@@ -40,12 +40,15 @@ Display a list of the students together with their mark and their grade
 ![App03](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20a%20list%20of%20the%20students%20together%20with%20their%20mark%20and%20their%20grade2.png)
 
 Calculate and display the mean mark, the minimum mark and the maximum mark
+
 ![App03](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Calculate%20and%20display%20the%20mean%20mark%2C%20the%20minimum%20mark%20and%20the%20maximum%20mark.png)
 
 Calculate and display a grade profile (the percentage of students obtaining each grade)
+
 ![App03](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Calculate%20and%20display%20a%20grade%20profile%20(the%20percentage%20of%20students%20obtaining%20each%20grade).png)
 
 Added new feature to edit the student name
+
 ![App03](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Added%20new%20feature%20to%20edit%20the%20student%20name.png)
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
