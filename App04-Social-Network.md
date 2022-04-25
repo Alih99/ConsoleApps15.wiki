@@ -30,6 +30,31 @@ The user can:-
 ![Class Diagram](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/App04-ClassDiagram.png)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+Add a message Post to the list of posts.
+![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Add%20a%20message%20Post%20to%20the%20list%20of%20posts..png)
+
+Add a photo or image Post to the list of posts.
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Add%20a%20photo%20or%20image%20Post%20to%20the%20list%20of%20posts..png
+
+Display all the posts with their comments and likes
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes.png
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes2.png
+
+Display all the posts for a date/time period
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes.png
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes2.png
+
+Display all the posts of a particular author
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20of%20a%20particular%20author.png
+
+Remove a particular post
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Remove%20a%20particular%20post..png
+
+Add comments to a particular post.
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Add%20comments%20to%20a%20particular%20post..png
+
+Like and unlike a particular post
+![testing]https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Like%20and%20unlike%20a%20particular%20post..png
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
