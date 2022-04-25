@@ -29,6 +29,8 @@ The first version of this application will allow a tutor to enter a single mark 
 ### UML: Class Diagram 
 ![Imperial BMI Units](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/App03-ClassDiagram.png)
 ## Testing
+Output and display an application heading
+![App03](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Output%20and%20display%20an%20application%20heading.png)
 
 ### Console Screen Shot
 *Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
