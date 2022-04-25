@@ -38,10 +38,12 @@ Add a photo or image Post to the list of posts
 
 Display all the posts with their comments and likes
 ![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes.png)
+
 ![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes2.png)
 
 Display all the posts for a date/time period
 ![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes.png)
+
 ![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Display%20all%20the%20posts%20with%20their%20comments%20and%20likes2.png)
 
 Display all the posts of a particular author
