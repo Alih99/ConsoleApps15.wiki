@@ -54,7 +54,6 @@ Remove a particular post
 
 Add comments to a particular post
 ![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Add%20comments%20to%20a%20particular%20post..png)
-
 Like and unlike a particular post
 ![testing](https://github.com/Alih99/ConsoleApps15/blob/master/screenshots/Like%20and%20unlike%20a%20particular%20post..png)
 ### Black Box Testing
